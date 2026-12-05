@@ -40,13 +40,13 @@
       ]
     },
     healthcheck: {
-      title: 'Automated Systems Healthcheck & Reporting Suite',
+      title: 'Automated Healthcheck & Compliance Auditing Suite',
       tags: 'PowerShell / EMC Networker / iDRAC / Active Directory',
       items: [
         ['Backup Monitoring', 'Integrated with EMC Networker REST API to automate backup job status and failure detection'],
         ['Hardware Health', 'Queried iDRAC REST API to monitor server hardware health and component status across infrastructure'],
         ['AD & NTP Auditing', 'Automated Active Directory user account auditing and NTP synchronization checks for compliance reporting'],
-        ['Unified Reporting', 'Consolidated healthcheck results into automated reports for proactive issue detection and operational visibility']
+        ['Unified Reporting', 'Consolidated health checks and audit results into automated reports for proactive issue detection, operational visibility, and government security compliance']
       ]
     },
     'backup-pipeline': {
@@ -54,7 +54,7 @@
       tags: 'Bash / Rclone / SSH / Cron',
       items: [
         ['Architecture', 'Designed and implemented an automated backup system for critical company applications'],
-        ['Reliability', 'Encrypted transfers to remote VPS storage with 100% reliability and zero data loss incidents'],
+        ['Encrypted Off-Site Transfers', 'Implemented encrypted backup transfers to remote VPS storage with 100% reliability and zero data loss incidents'],
         ['Alerting', 'Automated email notifications for backup failures and transfer interruptions']
       ]
     },
@@ -65,25 +65,6 @@
         ['Development', 'Built an integrated security toolkit combining Nikto and Nmap for vulnerability scanning'],
         ['AI Integration', 'Used Google Gemini API to analyze results and extract critical vulnerabilities'],
         ['Automation', 'Deployed scheduled scans on VPS that generate weekly email reports with prioritized security findings and remediation steps']
-      ]
-    },
-    'compliance-auditing': {
-      title: 'Automated Compliance & Infrastructure Auditing Suite',
-      tags: 'PowerShell / EMC Networker / iDRAC / Active Directory',
-      items: [
-        ['AD Auditing', 'Automated Active Directory user account auditing and NTP synchronization checks for compliance reporting'],
-        ['Backup Assurance', 'Integrated with EMC Networker REST API to automate backup job status and failure detection'],
-        ['Hardware Health', 'Queried iDRAC REST API to monitor server hardware health and component status across infrastructure'],
-        ['Unified Reporting', 'Consolidated audit results into automated reports supporting government security-compliance requirements']
-      ]
-    },
-    'encrypted-backup': {
-      title: 'Encrypted Enterprise Backup System',
-      tags: 'Bash / Rclone / SSH / Cron',
-      items: [
-        ['Architecture', 'Designed and implemented an automated backup system for critical company applications'],
-        ['Security', 'Implemented encrypted backup transfers to remote VPS storage with 100% reliability and zero data loss incidents'],
-        ['Monitoring', 'Integrated automated email alert system for backup failures and transfer interruptions']
       ]
     }
   };
