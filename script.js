@@ -30,23 +30,23 @@
 (function () {
   var projects = {
     monitoring: {
-      title: 'Production Monitoring Stack — Telegraf, InfluxDB & Grafana',
+      title: 'Production Monitoring for Docker Apps & Infrastructure — Telegraf, InfluxDB & Grafana',
       tags: 'Telegraf / InfluxDB / Grafana / Docker',
       items: [
-        ['Metric Collection', 'Deployed Telegraf agents across VPS and Docker nodes to aggregate real-time CPU, RAM, and disk I/O metrics'],
-        ['Container Visibility', 'Configured specialized monitors to track container health, resource consumption, and application-level performance'],
-        ['Data Visualization', 'Developed comprehensive Grafana dashboards to provide a centralized view of system health and infrastructure trends'],
-        ['Storage Optimization', 'Utilized InfluxDB as a time-series database to efficiently store and query high-resolution monitoring data']
+        'Monitored multiple containerized applications and the servers hosting them from a single stack.',
+        'Telegraf agents collect host metrics (CPU, memory, disk, network) and per-container Docker metrics.',
+        'InfluxDB stores time-series data; Grafana dashboards give a live view of app and infrastructure health.',
+        'Faster troubleshooting by correlating container behaviour with host resource usage.'
       ]
     },
     healthcheck: {
-      title: 'Automated Healthcheck & Compliance Auditing Suite',
-      tags: 'PowerShell / EMC Networker / iDRAC / Active Directory',
+      title: 'Daily Infrastructure Healthcheck & Audit Automation',
+      tags: 'PowerShell / Active Directory / EMC Networker / iDRAC',
       items: [
-        ['Backup Monitoring', 'Integrated with EMC Networker REST API to automate backup job status and failure detection'],
-        ['Hardware Health', 'Queried iDRAC REST API to monitor server hardware health and component status across infrastructure'],
-        ['AD & NTP Auditing', 'Automated Active Directory user account auditing and NTP synchronization checks for compliance reporting'],
-        ['Unified Reporting', 'Consolidated health checks and audit results into automated reports for proactive issue detection, operational visibility, and government security compliance']
+        'Automated daily health checks across core infrastructure, replacing manual verification.',
+        'Checks Active Directory and domain-controller health, backup job status, and server hardware health via iDRAC.',
+        'Generates a consolidated daily report for operations follow-up.',
+        'Keeps a dated record of checks that serves as audit and compliance evidence.'
       ]
     },
     'backup-pipeline': {
@@ -84,10 +84,14 @@
     listEl.textContent = '';
     data.items.forEach(function (item) {
       var li = document.createElement('li');
-      var strong = document.createElement('strong');
-      strong.textContent = item[0] + ': ';
-      li.appendChild(strong);
-      li.appendChild(document.createTextNode(item[1]));
+      if (typeof item === 'string') {
+        li.textContent = item;
+      } else {
+        var strong = document.createElement('strong');
+        strong.textContent = item[0] + ': ';
+        li.appendChild(strong);
+        li.appendChild(document.createTextNode(item[1]));
+      }
       listEl.appendChild(li);
     });
     modal.classList.add('open');
